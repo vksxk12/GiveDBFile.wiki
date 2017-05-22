@@ -16,10 +16,10 @@
 # 문서 링크
 [test] (https://github.com/vksxk12/GiveDBFile/wiki/_new) 
 
-[eclipse] (https://www.eclipse.org/)
+[eclipse] https://www.eclipse.org/
 
-[POI] (http://poi.apache.org/download.html) 
+[POI] http://poi.apache.org/download.html 
 
-[WindowBuilder] (https://eclipse.org/windowbuilder/) 
+[WindowBuilder] https://eclipse.org/windowbuilder/ 
 
-[Xampp] (https://www.apachefriends.org/index.html)
+[Xampp] https://www.apachefriends.org/index.html
