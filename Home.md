@@ -16,10 +16,10 @@
 
 * Xampp : 크로스 플랫폼 웹 서버 자유 소프트웨어 꾸러미이다. 주로 웹 개발에 사용된다.
 
-* Launch4j : 
+* Launch4j : 자바를 exe 파일로 만들어주는 툴 
 
 # 문서 링크
-[test] (https://github.com/vksxk12/GiveDBFile/wiki/_new) 
+[Wiki] (https://github.com/vksxk12/GiveDBFile/wiki/_new) 
 
 [eclipse] https://www.eclipse.org/
 
@@ -29,4 +29,4 @@
 
 [Xampp] https://www.apachefriends.org/index.html
 
-[Launch4j] 
+[Launch4j] http://launch4j.sourceforge.net/
