@@ -15,7 +15,8 @@
 * 오라클 jdbc드라이버를 'java\jre\lib\ext'에 저장
 
 
-# 개발 툴
+# 개발 환경
+### 개발 툴
 * JAVA eclipse(IDE)
 
 * oracle 
