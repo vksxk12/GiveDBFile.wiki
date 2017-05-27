@@ -16,10 +16,11 @@
 
 
 # 개발 환경
-##사용언어
-*JAVA
 
-*HTML
+### 사용언어 
+* JAVA
+
+* HTML
 ### 개발 툴
 * JAVA eclipse(IDE)
 
