@@ -22,7 +22,7 @@
 
 * Launch4j : 자바를 exe로 만들어주는 툴 
 
-* Maven Project : 
+* Maven Project : 소프트웨어 프로젝트 관리 및 이해 도구
 
 
 # 문서 링크
@@ -40,6 +40,6 @@
 
 [Launch4j] http://launch4j.sourceforge.net/
 
-[Maven Project]
+[Maven Project] https://maven.apache.org/
 
 [DB madang source] https://github.com/vksxk12/GiveDBFile/wiki/DB-madang-source
